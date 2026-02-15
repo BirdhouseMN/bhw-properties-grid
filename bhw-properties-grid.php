@@ -2,7 +2,7 @@
 /**
  * Plugin Name: BHW Properties Grid
  * Description: Registers a Property CPT and provides a [properties_grid] shortcode with AJAX "Load More" tiles.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Author: Birdhouse Web Design
  * License: GPLv2 or later
  * Text Domain: bhw-properties-grid
@@ -12,7 +12,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('BHW_PG_VERSION', '1.0.0');
+define('BHW_PG_VERSION', '1.1.0');
 define('BHW_PG_PLUGIN_FILE', __FILE__);
 define('BHW_PG_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('BHW_PG_PLUGIN_URL', plugin_dir_url(__FILE__));
